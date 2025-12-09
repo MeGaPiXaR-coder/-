@@ -1,0 +1,41 @@
+body {
+    font-family: sans-serif;
+}
+
+.buttons {
+    color: black;
+    font-size: 24px;
+    margin-left: 50px;;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+main img {
+    border-left: 10px dotted black;
+    margin-left: 60px;
+    text-align: center;
+}
+
+main p {
+    font-size: 18px;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 3px;
+}
+
+.rules {
+    font-size: 18px;
+    color: blue;
+}
+
+footer {
+    background-color: black;
+    padding: 5px;
+}
+
+footer p {
+    background-color: white;
+}
